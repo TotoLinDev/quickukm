@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRightLeft, Bus, ChevronRight, Pause, Play, Search, X } from 'lucide-react';
+import { ArrowRightLeft, Bus, ChevronRight, Search, X } from 'lucide-react';
 import CampusMap from '../components/CampusMap';
 import StopSelect from '../components/StopSelect';
 import {
@@ -13,7 +13,7 @@ export default function HomePage({ onTrip, onNavigate }) {
   const [to, setTo] = useState('');
   const [selectedStop, setSelectedStop] = useState(null);
   const [focusedLine, setFocusedLine] = useState(null);
-  const [pauseBusMotion, setPauseBusMotion] = useState(() =>
+  const [pauseBusMotion] = useState(() =>
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
   );
   const stop = STOPS_BY_ID[selectedStop];
@@ -60,13 +60,6 @@ export default function HomePage({ onTrip, onNavigate }) {
           </div>
         )}
       </section>
-      <div className="map-caption">
-        <button type="button" className="map-motion-control" onClick={() => setPauseBusMotion((paused) => !paused)}
-          aria-label={pauseBusMotion ? 'Play simulated bus movement' : 'Pause simulated bus movement'}>
-          {pauseBusMotion ? <Play size={13} /> : <Pause size={13} />}
-          Simulated buses
-        </button>
-      </div>
 
       <div className="legend" role="group" aria-label="Campus shuttle route numbers">
         {LINES.map((line) => (
