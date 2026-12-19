@@ -23,7 +23,7 @@ QuickUKM’s numeric badges show route numbers (1–4). Use the university track
 to identify the individual vehicle currently assigned to a route.
 For live locations and arrivals, UKM provides [MyUKM Smart Bus](https://www.ukm.my/kelestarian/sdgukm2024/sdg11/11-4-2/).
 
-**Live demo:** <https://a215445-coder.github.io/quickukm/>
+**Live demo:** <https://totolindev.github.io/quickukm/>
 
 | Web | iPhone |
 | --- | --- |
